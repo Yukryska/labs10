@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Робота з циклами в JavaScript — лабораторна № 10</title>
+  <script src="main.js" defer></script>
+  <style>
+    :root { color-scheme: light; font-family: "Inter", system-ui, sans-serif; color: #162b36; background: #f5f7f8; }
+    * { box-sizing: border-box; }
+    body { max-width: 55rem; margin: auto; padding: 2rem clamp(1rem, 4vw, 3rem); }
+    a { color: #125e62; text-underline-offset: 3px; }
+    header { margin: 2.25rem 0 1.75rem; }
+    header p { margin: 0; color: #4d6065; }
+    h1 { margin: .35rem 0 .7rem; font-size: clamp(2rem, 5vw, 3.3rem); letter-spacing: -.05em; line-height: 1.05; }
+    section { margin: 1rem 0; padding: 1.2rem 1.4rem; background: white; border: 1px solid #cdd9da; border-radius: .6rem; }
+    h2 { margin: 0; font-size: 1.25rem; }
+    section p { margin: .5rem 0 1rem; line-height: 1.5; }
+    button { padding: .65rem 1rem; background: #145d60; color: white; border: 0; border-radius: .3rem; font: inherit; font-weight: 600; cursor: pointer; }
+    button:hover { background: #0b4548; }
+    :focus-visible { outline: 3px solid #c77719; outline-offset: 3px; }
+    pre { margin: .85rem 0 0; padding: .8rem 1rem; background: #eef5f4; border-left: 3px solid #45928b; font: .95rem/1.5 monospace; max-height: 22rem; overflow: auto; }
+    pre:empty { display: none; }
+    #series-output, #game-output { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <nav><a href="../index.html">← До робіт курсу</a></nav>
+  <header>
+    <p>Лабораторна робота № 10 · Варіант 1</p>
+    <h1>Робота з циклами в JavaScript</h1>
+    <p>Обери завдання. Результат з’явиться на сторінці й у консолі браузера.</p>
+  </header>
+  <main>
+    <section>
+      <h2>1. Числовий ромб</h2>
+      <p>Введи розмір n. У найширшому рядку числа зростатимуть від 1 до n, а потім спадатимуть до 1.</p>
+      <button type="button" data-task="diamond">Побудувати ромб</button>
+      <pre id="diamond-output" aria-live="polite"></pre>
+    </section>
+    <section>
+      <h2>2. Сума гармонічного ряду</h2>
+      <p>Введи кількість членів n, щоб побачити ряд 1 + 1/2 + 1/3 + … + 1/n та його суму.</p>
+      <button type="button" data-task="series">Обчислити суму</button>
+      <pre id="series-output" aria-live="polite"></pre>
+    </section>
+    <section>
+      <h2>3. Вгадай число</h2>
+      <p>Браузер загадає число від 1 до 20. Після кожної спроби ти отримаєш підказку.</p>
+      <button type="button" data-task="game">Почати гру</button>
+      <pre id="game-output" aria-live="polite"></pre>
+    </section>
+  </main>
+</body>
+</html>
